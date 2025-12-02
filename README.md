@@ -37,11 +37,4 @@ InterviewAI is a smart, full-stack mock interview platform designed to simulate 
 | **Database**   | MongoDB          |
 | **AI & NLP**   | Google Gemini API |
 | **Voice Input**| Web Speech API |
-
----
-
-## 📦 Installation
-
-```bash
-# Clone the repo
-git clone https://github.com/theeaashish/interview-ai
+# INTERVIEW-AI
